@@ -14,6 +14,7 @@
 
 # 💫 About Me:
 Hello, I'm Krish Vinod<br>Full Stack & Backend Developer
+https://krishv24.github.io/Portfolio/
 
 
 ## 🌐 Socials:
